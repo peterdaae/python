@@ -16,7 +16,7 @@ everything from basic input/output and control flow to file handling and NumPy.
 | `lecture_07` | NumPy arrays, dtypes and element-wise operations |
 | `lecture_08` | Dot product and vector norms |
 | `lecture_09` | Transposing, indexing, slicing and boolean masks |
-| `MandatoryAssignment` | Data for the mandatory assignment (the full solution is in [Python-Mandatory-Assignment](https://github.com/peterdaae/Python-Mandatory-Assignment)) |
+| `MandatoryAssignment` | Data for the mandatory assignment, provided by the course (the full solution is in [Python-Mandatory-Assignment](https://github.com/peterdaae/Python-Mandatory-Assignment)) |
 
 `naming_conventions.py` sums up the PEP 8 naming rules used throughout.
 
@@ -45,3 +45,8 @@ The scripts in `lecture_06` read from `lecture_06/data/` and write their results
 ```bash
 python -m unittest discover -s tests -t .
 ```
+
+## Credits
+
+The exercises follow the lectures in the Python programming course at Kristiania. Some examples
+are based on the lecture material.
