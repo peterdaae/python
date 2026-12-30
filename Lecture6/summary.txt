@@ -1,5 +1,0 @@
-ERROR: 1
-DEBUG: 2
-INFO: 1
-WARNING: 2
-badline: 2
